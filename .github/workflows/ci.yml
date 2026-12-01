@@ -1,0 +1,32 @@
+# Type-check, offline tests, offline eval gate and CDK synth. No AWS credentials needed.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-test-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Type-check
+        run: npm run build
+      - name: Unit tests
+        run: npm test
+      - name: Offline eval gate (golden set, rule model)
+        run: npm run eval
+      - name: CDK synth
+        run: npx cdk synth --quiet
+        env:
+          CDK_DEFAULT_ACCOUNT: "123456789012"
+          CDK_DEFAULT_REGION: eu-north-1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: evals/report-offline.md

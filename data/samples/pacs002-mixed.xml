@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic test data. Not a real payment. -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.002.001.10">
+  <FIToFIPmtStsRpt>
+    <GrpHdr>
+      <MsgId>STS-0002</MsgId>
+      <CreDtTm>2026-12-01T09:30:00Z</CreDtTm>
+    </GrpHdr>
+    <OrgnlGrpInfAndSts>
+      <OrgnlMsgId>BATCH-20261201-001</OrgnlMsgId>
+      <OrgnlMsgNmId>pacs.008.001.08</OrgnlMsgNmId>
+    </OrgnlGrpInfAndSts>
+    <TxInfAndSts>
+      <OrgnlEndToEndId>E2E-0101</OrgnlEndToEndId>
+      <TxSts>RJCT</TxSts>
+      <StsRsnInf>
+        <Rsn><Cd>AM04</Cd></Rsn>
+      </StsRsnInf>
+      <OrgnlTxRef>
+        <IntrBkSttlmAmt Ccy="EUR">850.00</IntrBkSttlmAmt>
+      </OrgnlTxRef>
+    </TxInfAndSts>
+    <TxInfAndSts>
+      <OrgnlEndToEndId>E2E-0102</OrgnlEndToEndId>
+      <TxSts>RJCT</TxSts>
+      <StsRsnInf>
+        <Rsn><Cd>RR04</Cd></Rsn>
+      </StsRsnInf>
+      <OrgnlTxRef>
+        <IntrBkSttlmAmt Ccy="EUR">4300.00</IntrBkSttlmAmt>
+      </OrgnlTxRef>
+    </TxInfAndSts>
+    <TxInfAndSts>
+      <OrgnlEndToEndId>E2E-0103</OrgnlEndToEndId>
+      <TxSts>RJCT</TxSts>
+      <StsRsnInf>
+        <Rsn><Cd>BE04</Cd></Rsn>
+          <AddtlInf>Creditor postal address missing</AddtlInf>
+      </StsRsnInf>
+      <OrgnlTxRef>
+        <IntrBkSttlmAmt Ccy="EUR">15000.00</IntrBkSttlmAmt>
+      </OrgnlTxRef>
+    </TxInfAndSts>
+    <TxInfAndSts>
+      <OrgnlEndToEndId>E2E-0104</OrgnlEndToEndId>
+      <TxSts>RJCT</TxSts>
+      <StsRsnInf>
+        <Rsn><Cd>AC01</Cd></Rsn>
+      </StsRsnInf>
+      <OrgnlTxRef>
+        <IntrBkSttlmAmt Ccy="NOK">250000.00</IntrBkSttlmAmt>
+      </OrgnlTxRef>
+    </TxInfAndSts>
+    <TxInfAndSts>
+      <OrgnlEndToEndId>E2E-0105</OrgnlEndToEndId>
+      <TxSts>ACSP</TxSts>
+      <StsRsnInf>
+        <Rsn><Cd></Cd></Rsn>
+      </StsRsnInf>
+      <OrgnlTxRef>
+        <IntrBkSttlmAmt Ccy="NOK">10.00</IntrBkSttlmAmt>
+      </OrgnlTxRef>
+    </TxInfAndSts>
+  </FIToFIPmtStsRpt>
+</Document>

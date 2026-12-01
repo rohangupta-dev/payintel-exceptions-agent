@@ -1,0 +1,8 @@
+{
+  "app": "npx tsx infra/bin/app.ts",
+  "watch": { "include": ["src/**", "infra/**", "runbooks/**"] },
+  "context": {
+    "@aws-cdk/aws-lambda:recognizeLayerVersion": true,
+    "@aws-cdk/core:target-partitions": ["aws"]
+  }
+}
