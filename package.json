@@ -11,8 +11,8 @@
     "build": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "eval": "tsx evals/run.ts",
-    "eval:live": "EVAL_MODE=live tsx evals/run.ts",
-    "triage": "tsx src/cli.ts",
+    "eval:live": "EVAL_MODE=live tsx --env-file-if-exists=.env evals/run.ts",
+    "triage": "tsx --env-file-if-exists=.env src/cli.ts",
     "synth": "cdk synth --quiet",
     "deploy": "cdk deploy",
     "check": "npm run build && npm test && npm run eval"

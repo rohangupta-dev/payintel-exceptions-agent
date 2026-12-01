@@ -85,7 +85,7 @@ npm run triage -- --stuck 300                            # stuck payment past th
 With Bedrock access, add `--live`:
 
 ```bash
-export AWS_PROFILE=... MODEL_ID=eu.anthropic.claude-haiku-4-5-20251001-v1:0 BEDROCK_REGION=eu-north-1
+export AWS_PROFILE=... MODEL_ID=eu.anthropic.claude-haiku-5-5 BEDROCK_REGION=eu-north-1
 npm run triage -- data/samples/pacs002-mixed.xml --live
 ```
 
@@ -97,7 +97,7 @@ Prerequisites: an AWS account, credentials, Node 22, Bedrock model access for yo
 
 ```bash
 npx cdk deploy \
-  -c modelId=eu.anthropic.claude-haiku-4-5-20251001-v1:0 \
+  -c modelId=eu.anthropic.claude-haiku-5-5 \
   -c notifyEmail=you@example.com \
   -c priceInputPerMTok=<from Bedrock pricing> -c priceOutputPerMTok=<from Bedrock pricing>
 ```
